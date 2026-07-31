@@ -1,3 +1,11 @@
+> **Maintained fork.** This fork is loaded by a production Home Assistant installation
+> ([Arsenal](https://github.com/antoinevalentinHA/arsenal)) and is kept in working order for that reason.
+> Served branch: `main`. Upstream: [`Patrick762/bluetti-bt-lib`](https://github.com/Patrick762/bluetti-bt-lib).
+> Fixes are proposed upstream whenever upstream can take them.
+> Original upstream README follows.
+
+---
+
 # bluetti-bt-lib
 Inofficial Library for basic communication to bluetti powerstations.
 Core functions based on https://github.com/warhammerkid/bluetti_mqtt
