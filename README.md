@@ -1,6 +1,7 @@
 > **Maintained fork.** This fork is loaded by a production Home Assistant installation
 > ([Arsenal](https://github.com/antoinevalentinHA/arsenal)) and is kept in working order for that reason.
-> Served branch: `main`. Upstream: [`Patrick762/bluetti-bt-lib`](https://github.com/Patrick762/bluetti-bt-lib).
+> Consumers install a pinned release wheel, not a branch; releases are cut from `main`.
+> Upstream: [`Patrick762/bluetti-bt-lib`](https://github.com/Patrick762/bluetti-bt-lib).
 > Fixes are proposed upstream whenever upstream can take them.
 > Original upstream README follows.
 
@@ -94,7 +95,7 @@ instead of a moving branch, e.g.:
 
 ```json
 "requirements": [
-  "https://github.com/antoinevalentinHA/bluetti-bt-lib/releases/download/v1.0.0/bluetti_bt_lib-1.0.0-py3-none-any.whl"
+  "https://github.com/antoinevalentinHA/bluetti-bt-lib/releases/download/v1.1.0/bluetti_bt_lib-1.1.0-py3-none-any.whl"
 ]
 ```
 
